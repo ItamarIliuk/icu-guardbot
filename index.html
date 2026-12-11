@@ -7,7 +7,7 @@
 <meta name="description" content="ICU-GuardBot: a research robot that helps ICU nurses notice early signs of sepsis. Simulation-first with NVIDIA Isaac Sim and Omniverse. LABRIOT, UTFPR, Brazil.">
 <meta property="og:title" content="ICU-GuardBot">
 <meta property="og:description" content="A research robot that helps ICU nurses notice early signs of sepsis.">
-<meta property="og:image" content="assets/img/torso-bedside.png">
+<meta property="og:image" content="assets/img/torso-openamr.png">
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -178,8 +178,8 @@ footer p{margin:6px 0}
     </div>
   </div>
   <figure class="shot" style="margin:0">
-    <img src="assets/img/torso-bedside.png" width="1280" height="720" alt="Simulated ICU bedside with the robot's aluminum torso and two arms next to a hospital bed, an IV pole and a patient monitor">
-    <figcaption><span lang="en">Digital twin in NVIDIA Isaac Sim: the bimanual torso next to an ICU bed.</span><span lang="pt">Gêmeo digital no NVIDIA Isaac Sim: o torso com dois braços ao lado de um leito de UTI.</span></figcaption>
+    <img src="assets/img/torso-openamr.png" width="1280" height="720" alt="Simulated ICU bedside: the robot's aluminum column and two arms on a black OpenAMRobot 2.0 mobile base, parked beside a hospital bed, with a chair at the foot">
+    <figcaption><span lang="en">Digital twin in NVIDIA Isaac Sim: the bimanual torso on the OpenAMRobot 2.0 base, next to an ICU bed.</span><span lang="pt">Gêmeo digital no NVIDIA Isaac Sim: o torso com dois braços sobre a base OpenAMRobot 2.0, ao lado de um leito de UTI.</span></figcaption>
   </figure>
 </div></div>
 
@@ -227,12 +227,12 @@ footer p{margin:6px 0}
   <p class="sub" lang="pt">Cada movimento é planejado e testado num gêmeo digital de UTI antes de rodar no hardware. A UTI é montada no NVIDIA Isaac Sim e no Omniverse com assets hospitalares SimReady. ROS 2 e MoveIt 2 movem os braços simulados pelo mesmo driver usado nos braços reais. O torso agora fica sobre a base OpenAMRobot 2.0, as câmeras simuladas localizam o objeto antes de cada pega, e as habilidades dos braços são treinadas por aprendizado por reforço no NVIDIA Isaac Lab.</p>
   <div class="gallery">
     <figure class="shot" style="margin:0">
-      <img src="assets/img/head-camera.png" width="1280" height="720" loading="lazy" alt="Top view from the head depth camera: two robot arms over a hospital bed, passing a blue tube">
-      <figcaption><span lang="en">Head camera view (RealSense D435i, simulated): the two arms over the bed.</span><span lang="pt">Vista da câmera da cabeça (RealSense D435i, simulada): os dois braços sobre o leito.</span></figcaption>
+      <img src="assets/img/head-camera-openamr.png" width="1280" height="720" loading="lazy" alt="Top view from the head depth camera: two robot arms over a hospital bed, with a blue tube on a tray and the handover holder between them">
+      <figcaption><span lang="en">Head camera view (RealSense D435i, simulated): the two arms, the tube on its tray and the handover holder.</span><span lang="pt">Vista da câmera da cabeça (RealSense D435i, simulada): os dois braços, o tubo na bandeja e o suporte da troca.</span></figcaption>
     </figure>
     <figure class="shot" style="margin:0">
-      <img src="assets/img/icu-twin.png" width="1600" height="900" loading="lazy" alt="Simulated ICU room with two hospital beds, patient monitors and an IV pole">
-      <figcaption><span lang="en">The ICU digital twin: beds, monitors and IV pole from NVIDIA SimReady assets.</span><span lang="pt">O gêmeo digital da UTI: leitos, monitores e suporte de soro dos assets SimReady da NVIDIA.</span></figcaption>
+      <img src="assets/img/torso-side.png" width="1280" height="720" loading="lazy" alt="Side view of the robot: aluminum column with the arm bar reaching over the bed rail, on the black mobile base">
+      <figcaption><span lang="en">Side view: the column on the base and the cantilevered arm bar over the bed rail.</span><span lang="pt">Vista de lado: a coluna sobre a base e a barra dos braços em balanço sobre a grade da cama.</span></figcaption>
     </figure>
   </div>
   <div class="stats">
@@ -324,8 +324,8 @@ footer p{margin:6px 0}
 
 <footer><div class="wrap">
   <p>© 2026 LABRIOT · UTFPR Ponta Grossa</p>
-  <p lang="en">Hospital 3D assets: NVIDIA SimReady assets, CC BY 4.0. OpenAMRobot 2.0: software MIT, content CC BY 4.0. Product names are trademarks of their owners; this project is not endorsed by NVIDIA, Waveshare or Intel.</p>
-  <p lang="pt">Assets 3D hospitalares: NVIDIA SimReady assets, CC BY 4.0. OpenAMRobot 2.0: software MIT, conteúdo CC BY 4.0. Nomes de produtos são marcas dos seus donos; este projeto não é endossado pela NVIDIA, Waveshare ou Intel.</p>
+  <p lang="en">Hospital 3D assets in the images: NVIDIA SimReady bed_hospital_standard_a02 and chair_hospital_a01, CC BY 4.0. OpenAMRobot 2.0: software MIT, content CC BY 4.0; base chassis meshes CERN-OHL-P-2.0. Product names are trademarks of their owners; this project is not endorsed by NVIDIA, Waveshare or Intel.</p>
+  <p lang="pt">Assets 3D hospitalares nas imagens: NVIDIA SimReady bed_hospital_standard_a02 e chair_hospital_a01, CC BY 4.0. OpenAMRobot 2.0: software MIT, conteúdo CC BY 4.0; malhas do chassi da base CERN-OHL-P-2.0. Nomes de produtos são marcas dos seus donos; este projeto não é endossado pela NVIDIA, Waveshare ou Intel.</p>
 </div></footer>
 
 <script>

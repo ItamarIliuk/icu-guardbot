@@ -10,4 +10,5 @@ Ambassador project.
 regulator, and is not used in patient care.
 
 This repository holds only the static web page (`index.html` and `assets/`). Hospital 3D assets shown in the
-images: NVIDIA SimReady assets, CC BY 4.0.
+images: NVIDIA SimReady `bed_hospital_standard_a02` and `chair_hospital_a01`, CC BY 4.0.
+OpenAMRobot 2.0 base chassis meshes: CERN-OHL-P-2.0.
