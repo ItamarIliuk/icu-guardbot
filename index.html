@@ -223,8 +223,8 @@ footer p{margin:6px 0}
 
 <section id="sim"><div class="wrap">
   <h2><span lang="en">Built simulation-first</span><span lang="pt">Construído primeiro em simulação</span></h2>
-  <p class="sub" lang="en">Every motion is planned and tested in a digital twin of an ICU before it runs on hardware. The ICU is built in NVIDIA Isaac Sim and Omniverse from SimReady hospital assets. ROS 2 and MoveIt 2 drive the simulated arms through the same driver used on the real arms.</p>
-  <p class="sub" lang="pt">Cada movimento é planejado e testado num gêmeo digital de UTI antes de rodar no hardware. A UTI é montada no NVIDIA Isaac Sim e no Omniverse com assets hospitalares SimReady. ROS 2 e MoveIt 2 movem os braços simulados pelo mesmo driver usado nos braços reais.</p>
+  <p class="sub" lang="en">Every motion is planned and tested in a digital twin of an ICU before it runs on hardware. The ICU is built in NVIDIA Isaac Sim and Omniverse from SimReady hospital assets. ROS 2 and MoveIt 2 drive the simulated arms through the same driver used on the real arms. The torso now stands on the OpenAMRobot 2.0 base, the simulated cameras locate objects before each grasp, and arm skills are trained with reinforcement learning in NVIDIA Isaac Lab.</p>
+  <p class="sub" lang="pt">Cada movimento é planejado e testado num gêmeo digital de UTI antes de rodar no hardware. A UTI é montada no NVIDIA Isaac Sim e no Omniverse com assets hospitalares SimReady. ROS 2 e MoveIt 2 movem os braços simulados pelo mesmo driver usado nos braços reais. O torso agora fica sobre a base OpenAMRobot 2.0, as câmeras simuladas localizam o objeto antes de cada pega, e as habilidades dos braços são treinadas por aprendizado por reforço no NVIDIA Isaac Lab.</p>
   <div class="gallery">
     <figure class="shot" style="margin:0">
       <img src="assets/img/head-camera.png" width="1280" height="720" loading="lazy" alt="Top view from the head depth camera: two robot arms over a hospital bed, passing a blue tube">
@@ -238,18 +238,20 @@ footer p{margin:6px 0}
   <div class="stats">
     <div class="stat"><b>2 + 3</b><span lang="en">robot arms and depth cameras (RoArm-M3-Pro, D435i, 2× HP60C)</span><span lang="pt">braços e câmeras de profundidade (RoArm-M3-Pro, D435i, 2× HP60C)</span></div>
     <div class="stat"><b>0.39°</b><span lang="en">RMS joint tracking error, real time, in Isaac Sim</span><span lang="pt">erro rms de seguimento das juntas, em tempo real, no Isaac Sim</span></div>
-    <div class="stat"><b>0.06 ms</b><span lang="en">per solution of our 5-DOF IK, 100% of 10,000 test poses</span><span lang="pt">por solução da nossa IK de 5 GDL, 100% de 10 000 poses</span></div>
-    <div class="stat"><b>16/20</b><span lang="en">successful arm-to-arm handovers in physics simulation</span><span lang="pt">entregas entre os braços bem-sucedidas na física</span></div>
+    <div class="stat"><b>40/40</b><span lang="en">arm-to-arm tube handovers in physics simulation, with the tube located by the simulated cameras</span><span lang="pt">entregas do tubo entre os braços na física simulada, com o tubo localizado pelas câmeras simuladas</span></div>
+    <div class="stat"><b>99.9%</b><span lang="en">of reach targets within 1 cm by an Isaac Lab policy (95% of cubes placed within 2 cm)</span><span lang="pt">dos alvos de alcance a menos de 1 cm com uma política do Isaac Lab (95% dos cubos a menos de 2 cm)</span></div>
   </div>
 </div></section>
 
 <section id="status"><div class="wrap">
   <h2><span lang="en">Where we are</span><span lang="pt">Onde estamos</span></h2>
-  <p class="sub" lang="en">Honest status, updated November 2026. The sensing and alerting parts are still in development.</p>
-  <p class="sub" lang="pt">Estado real, atualizado em novembro de 2026. As partes de leitura dos sinais e de alerta ainda estão em desenvolvimento.</p>
+  <p class="sub" lang="en">Honest status, updated December 2026. The sensing and alerting parts are still in development.</p>
+  <p class="sub" lang="pt">Estado real, atualizado em dezembro de 2026. As partes de leitura dos sinais e de alerta ainda estão em desenvolvimento.</p>
   <ul class="roadmap">
     <li class="done"><span class="dot"></span><div><span lang="en">ICU digital twin in Isaac Sim with SimReady assets and the OpenAMRobot 2.0 mobile base</span><span lang="pt">Gêmeo digital da UTI no Isaac Sim com assets SimReady e a base móvel OpenAMRobot 2.0</span><small lang="en">Done</small><small lang="pt">Pronto</small></div></li>
     <li class="done"><span class="dot"></span><div><span lang="en">Bimanual torso with MoveIt 2, our ros2_control driver and the same code in simulation and on hardware</span><span lang="pt">Torso bimanual com MoveIt 2, nosso driver ros2_control e o mesmo código na simulação e no hardware</span><small lang="en">Done in simulation</small><small lang="pt">Pronto em simulação</small></div></li>
+    <li class="done"><span class="dot"></span><div><span lang="en">Camera perception for grasping: the head D435i and wrist HP60C cameras, simulated, locate the tube before each grasp (40/40 handovers); torso mounted on the OpenAMRobot 2.0 base</span><span lang="pt">Percepção para a pega: a D435i da cabeça e as HP60C dos punhos, simuladas, localizam o tubo antes de cada pega (40/40 entregas); torso montado sobre a base OpenAMRobot 2.0</span><small lang="en">Done in simulation</small><small lang="pt">Pronto em simulação</small></div></li>
+    <li class="doing"><span class="dot"></span><div><span lang="en">Arm skills trained in Isaac Lab: bimanual reach (99.9% within 1 cm) and cube pick-and-place (95% within 2 cm), with smooth, acceleration-limited motion</span><span lang="pt">Habilidades dos braços treinadas no Isaac Lab: alcance com os dois braços (99,9% a menos de 1 cm) e pegar e levar um cubo (95% a menos de 2 cm), com movimento suave e aceleração limitada</span><small lang="en">In progress, simulation</small><small lang="pt">Em andamento, simulação</small></div></li>
     <li class="doing"><span class="dot"></span><div><span lang="en">Move the robot software onto a Jetson Orin Nano Super and test the real arms</span><span lang="pt">Levar o software do robô para uma Jetson Orin Nano Super e testar os braços reais</span><small lang="en">In progress</small><small lang="pt">Em andamento</small></div></li>
     <li class="next"><span class="dot"></span><div><span lang="en">Read monitor screens with a vision-language model; skin temperature; urine output and color</span><span lang="pt">Ler as telas dos monitores com um modelo de visão e linguagem; temperatura da pele; volume e cor da urina</span><small lang="en">Next</small><small lang="pt">Próximo</small></div></li>
     <li class="next"><span class="dot"></span><div><span lang="en">Validate scales and thresholds with the medical team; ethics committee approval before any study with patients</span><span lang="pt">Validar escalas e limiares com a equipe médica; aprovação do comitê de ética antes de qualquer estudo com pacientes</span><small lang="en">Next</small><small lang="pt">Próximo</small></div></li>
@@ -272,11 +274,11 @@ footer p{margin:6px 0}
   <div class="cards">
     <div class="card">
       <h3><span lang="en">NVIDIA, in use</span><span lang="pt">NVIDIA, em uso</span></h3>
-      <div class="tags"><span class="tag nv">Isaac Sim</span><span class="tag nv">Omniverse · OpenUSD</span><span class="tag nv">SimReady assets</span><span class="tag nv">PhysX</span><span class="tag nv">CUDA</span><span class="tag nv">RTX GPUs</span></div>
+      <div class="tags"><span class="tag nv">Isaac Sim</span><span class="tag nv">Omniverse · OpenUSD</span><span class="tag nv">SimReady assets</span><span class="tag nv">Isaac Lab</span><span class="tag nv">PhysX</span><span class="tag nv">CUDA</span><span class="tag nv">RTX GPUs</span></div>
     </div>
     <div class="card">
       <h3><span lang="en">NVIDIA, next</span><span lang="pt">NVIDIA, próximos</span></h3>
-      <div class="tags"><span class="tag nv">Jetson Orin Nano Super</span><span class="tag nv">Cosmos Reason</span><span class="tag nv">Isaac Lab</span><span class="tag nv">TensorRT</span><span class="tag nv">NIM · Nemotron</span><span class="tag nv">Isaac ROS</span></div>
+      <div class="tags"><span class="tag nv">Jetson Orin Nano Super</span><span class="tag nv">Cosmos Reason</span><span class="tag nv">TensorRT</span><span class="tag nv">NIM · Nemotron</span><span class="tag nv">Isaac ROS</span></div>
     </div>
     <div class="card">
       <h3><span lang="en">Robotics stack</span><span lang="pt">Robótica</span></h3>
